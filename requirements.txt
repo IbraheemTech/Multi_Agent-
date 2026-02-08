@@ -1,0 +1,12 @@
+pydantic
+python_dotenv
+langchain-anthropic
+langchain-openai
+langchain-community
+wikipedia
+langchain
+groq
+openai
+loguru
+streamlit
+pandas
